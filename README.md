@@ -509,6 +509,7 @@ Tracing
 * [grafana github](https://github.com/grafana/grafana) - Grafana stack.
 * [chronograf github](https://github.com/influxdata/chronograf) - TICK stack.
 * [kibana github](https://github.com/elastic/kibana) - Elastic stack.
+* [Mothlight](https://github.com/k1yr5/mothlight) - Single-file, zero-dependency, read-only Node.js dashboard for live logs, listening ports, processes, system metrics, and SQLite databases.
 
 ***
 
