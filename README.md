@@ -17,6 +17,7 @@
     * [Opserver](#opserver)
     * [Netdata](#netdata)
     * [HertzBeat](#hertzbeat)
+    * [Trishul SNMP Suite](#trishul-snmp-suite)
 * [Nagios Monitoring](#nagios-monitoring)
     * [Icinga](#icinga)
     * [Naemon](#naemon)
@@ -111,6 +112,13 @@ Tranditional Data Center Monitoring tools.
 
 * [HertzBeat](https://www.hertzbeat.com/) - The open-source, real-time monitoring system.
 * [HertzBeat github](https://github.com/dromara/hertzbeat) - HertzBeat github.
+
+### Trishul SNMP Suite
+
+> Trishul SNMP Suite is a lightweight, zero-Net-SNMP Docker workbench for MIB browsing, SNMP device simulation, and trap receiving and replay.
+
+* [trishul-snmp-suite](https://www.trishul-dev.com/) - Official website for the Trishul SNMP and MIB suite.
+* [trishul-snmp-suite github](https://github.com/tosumitdhaka/trishul-snmp-suite) - Zero-Net-SNMP Docker workbench for MIB browsing, SNMP simulation, and trap replay.
 
 ***
 
